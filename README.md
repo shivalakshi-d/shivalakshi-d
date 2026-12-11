@@ -1,11 +1,11 @@
 ## Hi there 👋
-\<h1 align="center"> I'm Shivalakshi \</h1>
+<h1 >I'm Shivalakshi </h1>
 
-\<h3 align="center">Aspiring Software Developer | AI & Web Development Enthusiast\</h3>
+<h3 >Aspiring Software Developer | AI & Web Development Enthusiast</h3>
 
-\<p align="center">   Passionate about building innovative applications and solving real-world problems through technology. \</p>
-
----
+<p >
+Passionate about building innovative applications and solving real-world problems through technology.
+</p>
 
 ### 👩‍💻 About Me
 
@@ -52,9 +52,5 @@
 
 - Linkdin : www.linkedin.com/in/shivalakshi-210-d
 
----
 
-\<p align="center">
-&#x20; \<b>✨ Learn. Build. Innovate. Repeat. ✨\</b>
-\</p>
 
