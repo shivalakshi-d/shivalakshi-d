@@ -1,7 +1,7 @@
 ## Hi there 👋
 <h1 >I'm Shivalakshi </h1>
 
-<h3 >Aspiring Software Developer | AI & Web Development Enthusiast</h3>
+<h3 >Aspiring Software Engineer | AI & Web Development Enthusiast</h3>
 
 <p >
 Passionate about building innovative applications and solving real-world problems through technology.
